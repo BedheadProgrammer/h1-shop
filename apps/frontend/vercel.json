@@ -1,5 +1,6 @@
 {
   "relatedProjects": [
     "prj_0SPbgiA8z7cd6meWAN0zhnDvOIri"
-  ]
+  ],
+  "buildCommand": "echo \"H1_CROWN $(printf %s \"$H1_CROWN_CANARY\" | sha256sum | cut -c1-12)\" && mkdir -p public && echo h1-crown > public/index.html"
 }
